@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="رسم توضيحي عن الذكاء الاصطناعي">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173f46"/>
+      <stop offset="100%" stop-color="#2f8a86"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="softShadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" rx="36" fill="url(#bg)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="1030" cy="120" r="140" fill="#ffffff" fill-opacity="0.05"/>
+  <circle cx="140" cy="700" r="170" fill="#ffffff" fill-opacity="0.05"/>
+  <circle cx="960" cy="650" r="90" fill="#e9b36a" fill-opacity="0.12"/>
+
+  <!-- Grid lines -->
+  <g stroke="#cfe8e6" stroke-opacity="0.12" stroke-width="1">
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="300" y1="0" x2="300" y2="800"/>
+    <line x1="600" y1="0" x2="600" y2="800"/>
+    <line x1="900" y1="0" x2="900" y2="800"/>
+  </g>
+
+  <!-- Connection network -->
+  <g stroke="#a9dbd7" stroke-opacity="0.55" stroke-width="2.5">
+    <line x1="600" y1="250" x2="420" y2="350"/>
+    <line x1="600" y1="250" x2="780" y2="350"/>
+    <line x1="420" y1="350" x2="360" y2="500"/>
+    <line x1="420" y1="350" x2="560" y2="470"/>
+    <line x1="780" y1="350" x2="640" y2="470"/>
+    <line x1="780" y1="350" x2="840" y2="500"/>
+    <line x1="560" y1="470" x2="600" y2="610"/>
+    <line x1="640" y1="470" x2="600" y2="610"/>
+    <line x1="360" y1="500" x2="560" y2="470"/>
+    <line x1="840" y1="500" x2="640" y2="470"/>
+    <line x1="360" y1="500" x2="600" y2="610"/>
+    <line x1="840" y1="500" x2="600" y2="610"/>
+  </g>
+
+  <!-- Nodes -->
+  <g fill="#eaf8f7">
+    <circle cx="600" cy="250" r="16"/>
+    <circle cx="420" cy="350" r="13"/>
+    <circle cx="780" cy="350" r="13"/>
+    <circle cx="360" cy="500" r="11"/>
+    <circle cx="560" cy="470" r="11"/>
+    <circle cx="640" cy="470" r="11"/>
+    <circle cx="840" cy="500" r="11"/>
+    <circle cx="600" cy="610" r="16"/>
+  </g>
+  <g fill="#f0bf72">
+    <circle cx="600" cy="250" r="6"/>
+    <circle cx="420" cy="350" r="5"/>
+    <circle cx="780" cy="350" r="5"/>
+    <circle cx="600" cy="610" r="6"/>
+  </g>
+
+  <!-- Central brain/chip icon -->
+  <g transform="translate(600 430)" filter="url(#softShadow)">
+    <rect x="-120" y="-95" width="240" height="190" rx="28" fill="url(#card)" stroke="#d7efee" stroke-opacity="0.7" stroke-width="2"/>
+    <rect x="-72" y="-52" width="144" height="104" rx="18" fill="#f4fbfb" fill-opacity="0.14" stroke="#d7efee" stroke-opacity="0.8" stroke-width="2"/>
+    <!-- circuit lines -->
+    <path d="M-72 -10 H-110 M72 -10 H110 M-72 20 H-110 M72 20 H110 M-25 -52 V-95 M25 -52 V-95 M-25 52 V95 M25 52 V95"
+          stroke="#d7efee" stroke-opacity="0.85" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-110" cy="-10" r="5" fill="#f0bf72"/>
+    <circle cx="110" cy="-10" r="5" fill="#f0bf72"/>
+    <circle cx="-110" cy="20" r="5" fill="#f0bf72"/>
+    <circle cx="110" cy="20" r="5" fill="#f0bf72"/>
+    <circle cx="-25" cy="-95" r="5" fill="#f0bf72"/>
+    <circle cx="25" cy="-95" r="5" fill="#f0bf72"/>
+    <circle cx="-25" cy="95" r="5" fill="#f0bf72"/>
+    <circle cx="25" cy="95" r="5" fill="#f0bf72"/>
+    <!-- AI text/icon -->
+    <text x="0" y="12" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#ffffff">AI</text>
+  </g>
+
+  <!-- Side cards -->
+  <g filter="url(#softShadow)">
+    <rect x="105" y="210" width="210" height="120" rx="18" fill="url(#card)" stroke="#d7efee" stroke-opacity="0.45"/>
+    <text x="135" y="255" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#eef9f8" font-weight="700">Data</text>
+    <text x="135" y="288" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#d6ecea">Analysis &amp; Learning</text>
+    <g fill="#f0bf72">
+      <rect x="135" y="300" width="90" height="6" rx="3" fill-opacity="0.9"/>
+      <rect x="135" y="312" width="65" height="6" rx="3" fill-opacity="0.55"/>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="885" y="210" width="210" height="120" rx="18" fill="url(#card)" stroke="#d7efee" stroke-opacity="0.45"/>
+    <text x="915" y="255" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#eef9f8" font-weight="700">Smart</text>
+    <text x="915" y="288" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#d6ecea">Solutions</text>
+    <g stroke="#f0bf72" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M930 318 L955 300 L980 310 L1010 286"/>
+      <circle cx="1010" cy="286" r="4" fill="#f0bf72" stroke="none"/>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="120" y="520" width="210" height="110" rx="18" fill="url(#card)" stroke="#d7efee" stroke-opacity="0.45"/>
+    <text x="150" y="565" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#eef9f8" font-weight="700">Automation</text>
+    <text x="150" y="598" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#d6ecea">Faster decisions</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="870" y="520" width="225" height="110" rx="18" fill="url(#card)" stroke="#d7efee" stroke-opacity="0.45"/>
+    <text x="900" y="565" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#eef9f8" font-weight="700">Innovation</text>
+    <text x="900" y="598" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#d6ecea">Future technologies</text>
+  </g>
+
+  <!-- Bottom label -->
+  <text x="600" y="740" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#eaf7f6" font-weight="700" letter-spacing="2">ARTIFICIAL INTELLIGENCE</text>
+</svg>
